@@ -7,7 +7,7 @@ I'm Nayon, a Computer Science student at CMU. More about me at [nayonkim.me](htt
   "major": "Computer Science",
   "concentration": "Machine Learning",
   "interests": ["computer vision", "simulation", "robotics"],
-  "tech_stack": {
+  "tech": {
     "languages": [
       "Python", "C", "C++", "Java", "Go", "TypeScript", "JavaScript",
       "SQL", "Swift", "Standard ML"
