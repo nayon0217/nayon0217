@@ -1,6 +1,6 @@
-### Hi there, I'm Nayon!
+## Hi there! 👋
 
-I'm a Computer Science student at CMU. Visit my website! [nayonkim.me](https://nayonkim.me)
+I'm Nayon, a Computer Science student at CMU. More on [nayonkim.me](https://nayonkim.me)
 
 ```json
 {
