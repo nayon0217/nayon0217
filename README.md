@@ -1,6 +1,6 @@
-## Hi there! 👋
+## Hi there! 👋😃
 
-I'm Nayon, a Computer Science student at CMU. More on [nayonkim.me](https://nayonkim.me)
+I'm Nayon, a Computer Science student at CMU. More about me at [nayonkim.me](https://nayonkim.me) 👩‍🔬
 
 ```json
 {
@@ -10,13 +10,15 @@ I'm Nayon, a Computer Science student at CMU. More on [nayonkim.me](https://nayo
   "tech_stack": {
     "languages": [
       "Python", "C", "C++", "Java", "Go", "TypeScript", "JavaScript",
-      "SQL", "Swift", "Kotlin", "SML", "x86-64 Assembly"
+      "SQL", "Swift", "Standard ML"
     ],
     "frontend": ["React", "Next.js", "Svelte"],
-    "backend": ["Node.js", "FastAPI", "Flask", "PostgreSQL", "Redis", "REST APIs"],
-    "ml": ["PyTorch", "OpenCV", "NumPy", "LangChain", "LangGraph", "CUDA"],
-    "robotics": ["ROS 2", "Open3D", "Drake", "Genesis"],
-    "infra": ["Linux", "AWS", "Docker", "Kubernetes", "Git"]
+    "backend": ["Node.js", "FastAPI", "Flask", "PostgreSQL", "Redis"],
+    "ml_robotics": [
+      "PyTorch", "TensorFlow", "NumPy", "OpenCV", "Open3D",
+      "ROS 2", "LangChain", "LangGraph"
+    ],
+    "infra": ["Linux", "AWS", "Docker", "Kubernetes"]
   }
 }
 ```
